@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:16:52.609999+00:00",
+  "generated_at": "2026-11-28T18:26:33.435740+00:00",
   "league_id": 1465498,
   "season": "Gameweek 12",
   "latest_finished_gw": 11,
@@ -587,7 +587,7 @@
         "manager": "Michael",
         "team": "Backstreet Moyes",
         "points": 2,
-        "captain_points": 0,
+        "captain_points": 8,
         "negative": [],
         "bench10": [],
         "reds": [],
