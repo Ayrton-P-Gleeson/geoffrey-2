@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:26:33.435740+00:00",
+  "generated_at": "2026-11-28T23:58:52.757579+00:00",
   "league_id": 1465498,
   "season": "Gameweek 12",
   "latest_finished_gw": 11,
@@ -45,7 +45,7 @@
   },
   "display_gw": 12,
   "display_status": "live",
-  "average": 3,
+  "average": 11,
   "managers": [
     {
       "id": 2656684,
@@ -59,7 +59,7 @@
       "id": 8392502,
       "manager": "Ciarán",
       "team": "PowerRangersFC",
-      "gw_points": 2,
+      "gw_points": 7,
       "fine_total": 0,
       "total_fines": 32
     },
@@ -67,7 +67,7 @@
       "id": 68523,
       "manager": "Heno",
       "team": "Grovine",
-      "gw_points": 2,
+      "gw_points": 4,
       "fine_total": 0,
       "total_fines": 29
     },
@@ -75,7 +75,7 @@
       "id": 2182665,
       "manager": "Michael",
       "team": "Backstreet Moyes",
-      "gw_points": 2,
+      "gw_points": 35,
       "fine_total": 0,
       "total_fines": 14
     }
@@ -545,7 +545,7 @@
   ],
   "gameweek_detail": {
     "gw": 12,
-    "average": 3,
+    "average": 11,
     "finished": false,
     "status": "live",
     "deadline_at": "2026-11-27T18:30:00Z",
@@ -564,7 +564,7 @@
       {
         "manager": "Ciarán",
         "team": "PowerRangersFC",
-        "points": 2,
+        "points": 7,
         "captain_points": 0,
         "negative": [],
         "bench10": [],
@@ -575,7 +575,7 @@
       {
         "manager": "Heno",
         "team": "Grovine",
-        "points": 2,
+        "points": 4,
         "captain_points": 0,
         "negative": [],
         "bench10": [],
@@ -586,7 +586,7 @@
       {
         "manager": "Michael",
         "team": "Backstreet Moyes",
-        "points": 2,
+        "points": 35,
         "captain_points": 8,
         "negative": [],
         "bench10": [],
