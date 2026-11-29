@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:13:22.027413+00:00",
+  "generated_at": "2026-11-29T16:29:21.401433+00:00",
   "league_id": 1465498,
   "season": "Gameweek 12",
   "latest_finished_gw": 11,
@@ -554,9 +554,11 @@
         "manager": "Ayrton",
         "team": "SpendItLikeBoehly",
         "points": 2,
-        "captain_points": 0,
+        "captain_points": 7,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Hall"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
@@ -565,7 +567,7 @@
         "manager": "Ciarán",
         "team": "PowerRangersFC",
         "points": 7,
-        "captain_points": 0,
+        "captain_points": 2,
         "negative": [],
         "bench10": [],
         "reds": [],
@@ -576,9 +578,11 @@
         "manager": "Heno",
         "team": "Grovine",
         "points": 4,
-        "captain_points": 0,
+        "captain_points": 2,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Slater"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
