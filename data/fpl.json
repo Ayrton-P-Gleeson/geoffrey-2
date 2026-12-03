@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:57:23.507594+00:00",
+  "generated_at": "2026-12-03T04:51:58.096715+00:00",
   "league_id": 1465498,
   "season": "Gameweek 13",
   "latest_finished_gw": 12,
@@ -45,13 +45,13 @@
   },
   "display_gw": 13,
   "display_status": "live",
-  "average": 0,
+  "average": 38,
   "managers": [
     {
       "id": 2656684,
       "manager": "Ayrton",
       "team": "SpendItLikeBoehly",
-      "gw_points": 0,
+      "gw_points": 60,
       "fine_total": 0,
       "total_fines": 24
     },
@@ -59,7 +59,7 @@
       "id": 8392502,
       "manager": "Ciarán",
       "team": "PowerRangersFC",
-      "gw_points": 0,
+      "gw_points": 41,
       "fine_total": 0,
       "total_fines": 33
     },
@@ -67,7 +67,7 @@
       "id": 68523,
       "manager": "Heno",
       "team": "Grovine",
-      "gw_points": 0,
+      "gw_points": 47,
       "fine_total": 0,
       "total_fines": 35
     },
@@ -75,7 +75,7 @@
       "id": 2182665,
       "manager": "Michael",
       "team": "Backstreet Moyes",
-      "gw_points": 0,
+      "gw_points": 37,
       "fine_total": 0,
       "total_fines": 14
     }
@@ -601,7 +601,7 @@
   ],
   "gameweek_detail": {
     "gw": 13,
-    "average": 0,
+    "average": 38,
     "finished": false,
     "status": "live",
     "deadline_at": "2026-12-01T18:30:00Z",
@@ -609,10 +609,12 @@
       {
         "manager": "Ayrton",
         "team": "SpendItLikeBoehly",
-        "points": 0,
-        "captain_points": 0,
+        "points": 60,
+        "captain_points": 8,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Verbruggen"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
@@ -620,10 +622,12 @@
       {
         "manager": "Ciarán",
         "team": "PowerRangersFC",
-        "points": 0,
-        "captain_points": 0,
+        "points": 41,
+        "captain_points": 2,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Verbruggen"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
@@ -631,8 +635,8 @@
       {
         "manager": "Heno",
         "team": "Grovine",
-        "points": 0,
-        "captain_points": 0,
+        "points": 47,
+        "captain_points": 2,
         "negative": [],
         "bench10": [],
         "reds": [],
@@ -642,10 +646,12 @@
       {
         "manager": "Michael",
         "team": "Backstreet Moyes",
-        "points": 0,
-        "captain_points": 0,
+        "points": 37,
+        "captain_points": 8,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Verbruggen"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
