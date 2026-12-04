@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T05:52:10.003100+00:00",
+  "generated_at": "2026-12-04T11:07:45.609642+00:00",
   "league_id": 1465498,
   "season": "Gameweek 13",
-  "latest_finished_gw": 12,
+  "latest_finished_gw": 13,
   "gameweek_deadlines": {
     "1": "2026-08-21T17:30:00Z",
     "2": "2026-08-28T17:30:00Z",
@@ -44,43 +44,107 @@
     "38": "2027-05-30T13:30:00Z"
   },
   "display_gw": 13,
-  "display_status": "live",
-  "average": 39,
+  "display_status": "finished",
+  "average": 43,
   "managers": [
     {
       "id": 2656684,
       "manager": "Ayrton",
       "team": "SpendItLikeBoehly",
-      "gw_points": 62,
-      "fine_total": 0,
-      "total_fines": 24
+      "gw_points": 69,
+      "fine_total": 1,
+      "total_fines": 25
     },
     {
       "id": 8392502,
       "manager": "Ciarán",
       "team": "PowerRangersFC",
       "gw_points": 42,
-      "fine_total": 0,
-      "total_fines": 33
+      "fine_total": 6,
+      "total_fines": 39
     },
     {
       "id": 68523,
       "manager": "Heno",
       "team": "Grovine",
-      "gw_points": 50,
-      "fine_total": 0,
-      "total_fines": 35
+      "gw_points": 56,
+      "fine_total": 1,
+      "total_fines": 36
     },
     {
       "id": 2182665,
       "manager": "Michael",
       "team": "Backstreet Moyes",
-      "gw_points": 40,
-      "fine_total": 0,
-      "total_fines": 14
+      "gw_points": 42,
+      "fine_total": 5,
+      "total_fines": 19
     }
   ],
-  "fines": [],
+  "fines": [
+    {
+      "key": "gw13-2656684-Bench player ≥10",
+      "gw": 13,
+      "manager": "Ayrton",
+      "reason": "Bench player ≥10",
+      "amount": 1
+    },
+    {
+      "key": "gw13-8392502-Below official FPL average",
+      "gw": 13,
+      "manager": "Ciarán",
+      "reason": "Below official FPL average",
+      "amount": 2
+    },
+    {
+      "key": "gw13-8392502-Bench player ≥10",
+      "gw": 13,
+      "manager": "Ciarán",
+      "reason": "Bench player ≥10",
+      "amount": 1
+    },
+    {
+      "key": "gw13-8392502-Captain ≤4",
+      "gw": 13,
+      "manager": "Ciarán",
+      "reason": "Captain ≤4",
+      "amount": 1
+    },
+    {
+      "key": "gw13-8392502-Lowest of four",
+      "gw": 13,
+      "manager": "Ciarán",
+      "reason": "Lowest of four",
+      "amount": 2
+    },
+    {
+      "key": "gw13-68523-Captain ≤4",
+      "gw": 13,
+      "manager": "Heno",
+      "reason": "Captain ≤4",
+      "amount": 1
+    },
+    {
+      "key": "gw13-2182665-Below official FPL average",
+      "gw": 13,
+      "manager": "Michael",
+      "reason": "Below official FPL average",
+      "amount": 2
+    },
+    {
+      "key": "gw13-2182665-Bench player ≥10",
+      "gw": 13,
+      "manager": "Michael",
+      "reason": "Bench player ≥10",
+      "amount": 1
+    },
+    {
+      "key": "gw13-2182665-Lowest of four",
+      "gw": 13,
+      "manager": "Michael",
+      "reason": "Lowest of four",
+      "amount": 2
+    }
+  ],
   "all_fines": [
     {
       "key": "gw1-2656684-Below official FPL average",
@@ -571,6 +635,69 @@
       "manager": "Heno",
       "reason": "Lowest of four",
       "amount": 2
+    },
+    {
+      "key": "gw13-2656684-Bench player ≥10",
+      "gw": 13,
+      "manager": "Ayrton",
+      "reason": "Bench player ≥10",
+      "amount": 1
+    },
+    {
+      "key": "gw13-8392502-Below official FPL average",
+      "gw": 13,
+      "manager": "Ciarán",
+      "reason": "Below official FPL average",
+      "amount": 2
+    },
+    {
+      "key": "gw13-8392502-Bench player ≥10",
+      "gw": 13,
+      "manager": "Ciarán",
+      "reason": "Bench player ≥10",
+      "amount": 1
+    },
+    {
+      "key": "gw13-8392502-Captain ≤4",
+      "gw": 13,
+      "manager": "Ciarán",
+      "reason": "Captain ≤4",
+      "amount": 1
+    },
+    {
+      "key": "gw13-8392502-Lowest of four",
+      "gw": 13,
+      "manager": "Ciarán",
+      "reason": "Lowest of four",
+      "amount": 2
+    },
+    {
+      "key": "gw13-68523-Captain ≤4",
+      "gw": 13,
+      "manager": "Heno",
+      "reason": "Captain ≤4",
+      "amount": 1
+    },
+    {
+      "key": "gw13-2182665-Below official FPL average",
+      "gw": 13,
+      "manager": "Michael",
+      "reason": "Below official FPL average",
+      "amount": 2
+    },
+    {
+      "key": "gw13-2182665-Bench player ≥10",
+      "gw": 13,
+      "manager": "Michael",
+      "reason": "Bench player ≥10",
+      "amount": 1
+    },
+    {
+      "key": "gw13-2182665-Lowest of four",
+      "gw": 13,
+      "manager": "Michael",
+      "reason": "Lowest of four",
+      "amount": 2
     }
   ],
   "fine_totals": [
@@ -578,46 +705,48 @@
       "manager": "Ayrton",
       "team": "SpendItLikeBoehly",
       "id": 2656684,
-      "total_fines": 24
+      "total_fines": 25
     },
     {
       "manager": "Ciarán",
       "team": "PowerRangersFC",
       "id": 8392502,
-      "total_fines": 33
+      "total_fines": 39
     },
     {
       "manager": "Heno",
       "team": "Grovine",
       "id": 68523,
-      "total_fines": 35
+      "total_fines": 36
     },
     {
       "manager": "Michael",
       "team": "Backstreet Moyes",
       "id": 2182665,
-      "total_fines": 14
+      "total_fines": 19
     }
   ],
   "gameweek_detail": {
     "gw": 13,
-    "average": 39,
-    "finished": false,
-    "status": "live",
+    "average": 43,
+    "finished": true,
+    "status": "finished",
     "deadline_at": "2026-12-01T18:30:00Z",
     "managers": [
       {
         "manager": "Ayrton",
         "team": "SpendItLikeBoehly",
-        "points": 62,
+        "points": 69,
         "captain_points": 8,
         "negative": [],
         "bench10": [
           "Verbruggen"
         ],
         "reds": [],
-        "reasons": [],
-        "fine_total": 0
+        "reasons": [
+          "Bench ≥10 ×1 (€1)"
+        ],
+        "fine_total": 1
       },
       {
         "manager": "Ciarán",
@@ -629,32 +758,43 @@
           "Verbruggen"
         ],
         "reds": [],
-        "reasons": [],
-        "fine_total": 0
+        "reasons": [
+          "Below official FPL average (€2)",
+          "Bench ≥10 ×1 (€1)",
+          "Captain ≤4 (€1)",
+          "Lowest of four (€2)"
+        ],
+        "fine_total": 6
       },
       {
         "manager": "Heno",
         "team": "Grovine",
-        "points": 50,
+        "points": 56,
         "captain_points": 2,
         "negative": [],
         "bench10": [],
         "reds": [],
-        "reasons": [],
-        "fine_total": 0
+        "reasons": [
+          "Captain ≤4 (€1)"
+        ],
+        "fine_total": 1
       },
       {
         "manager": "Michael",
         "team": "Backstreet Moyes",
-        "points": 40,
+        "points": 42,
         "captain_points": 8,
         "negative": [],
         "bench10": [
           "Verbruggen"
         ],
         "reds": [],
-        "reasons": [],
-        "fine_total": 0
+        "reasons": [
+          "Below official FPL average (€2)",
+          "Bench ≥10 ×1 (€1)",
+          "Lowest of four (€2)"
+        ],
+        "fine_total": 5
       }
     ]
   },
