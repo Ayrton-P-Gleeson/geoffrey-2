@@ -131,12 +131,14 @@ def calc_manager(manager, gameweek, live, elements):
         if stats.get('red_cards', 0) > 0:
             reds.append(player_name)
         if pick.get('is_captain'):
-            captain_points = points
+            # Fine rule uses the points actually awarded to the captain slot,
+            # including the captain multiplier.
+            captain_points = points * (2 if pick.get('multiplier', 1) == 2 else 1)
 
     entry_history = picks.get('entry_history', {})
     return {
         'manager': manager['name'], 'team': manager['team'], 'id': manager['id'],
-        'points': entry_history.get('points', 0) or 0,
+        'points': max(0, (entry_history.get('points', 0) or 0) - (entry_history.get('event_transfers_cost', 0) or 0)),
         'negative': negative, 'bench10': bench10, 'reds': reds,
         'captain_points': captain_points, 'reasons': [],
     }
