@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:18:45.325052+00:00",
+  "generated_at": "2026-12-13T19:28:56.441941+00:00",
   "league_id": 1465498,
   "season": "Gameweek 15",
   "latest_finished_gw": 14,
@@ -717,7 +717,9 @@
         "points": 31,
         "captain_points": 6,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Ødegaard"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
@@ -752,7 +754,9 @@
         "points": 31,
         "captain_points": 4,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Manzambi"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
