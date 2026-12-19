@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:09:09.739094+00:00",
+  "generated_at": "2026-12-19T17:52:20.257968+00:00",
   "league_id": 1465498,
   "season": "Gameweek 16",
   "latest_finished_gw": 15,
@@ -750,9 +750,11 @@
         "manager": "Ayrton",
         "team": "SpendItLikeBoehly",
         "points": 0,
-        "captain_points": 0,
+        "captain_points": 26,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Barnes"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
@@ -761,9 +763,11 @@
         "manager": "Ciarán",
         "team": "PowerRangersFC",
         "points": 0,
-        "captain_points": 0,
+        "captain_points": 26,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Barnes"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
@@ -772,7 +776,7 @@
         "manager": "Heno",
         "team": "Grovine",
         "points": 0,
-        "captain_points": 0,
+        "captain_points": 13,
         "negative": [],
         "bench10": [],
         "reds": [],
@@ -783,7 +787,7 @@
         "manager": "Michael",
         "team": "Backstreet Moyes",
         "points": 0,
-        "captain_points": 0,
+        "captain_points": 26,
         "negative": [],
         "bench10": [],
         "reds": [],
