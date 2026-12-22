@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:56:09.461780+00:00",
+  "generated_at": "2026-12-22T02:04:36.454558+00:00",
   "league_id": 1465498,
   "season": "Gameweek 16",
   "latest_finished_gw": 15,
@@ -45,13 +45,13 @@
   },
   "display_gw": 16,
   "display_status": "live",
-  "average": 62,
+  "average": 65,
   "managers": [
     {
       "id": 2656684,
       "manager": "Ayrton",
       "team": "SpendItLikeBoehly",
-      "gw_points": 70,
+      "gw_points": 71,
       "fine_total": 0,
       "total_fines": 29
     },
@@ -59,7 +59,7 @@
       "id": 8392502,
       "manager": "Ciarán",
       "team": "PowerRangersFC",
-      "gw_points": 75,
+      "gw_points": 77,
       "fine_total": 0,
       "total_fines": 49
     },
@@ -67,7 +67,7 @@
       "id": 68523,
       "manager": "Heno",
       "team": "Grovine",
-      "gw_points": 87,
+      "gw_points": 91,
       "fine_total": 0,
       "total_fines": 37
     },
@@ -75,7 +75,7 @@
       "id": 2182665,
       "manager": "Michael",
       "team": "Backstreet Moyes",
-      "gw_points": 97,
+      "gw_points": 96,
       "fine_total": 0,
       "total_fines": 20
     }
@@ -741,7 +741,7 @@
   ],
   "gameweek_detail": {
     "gw": 16,
-    "average": 62,
+    "average": 65,
     "finished": false,
     "status": "live",
     "deadline_at": "2026-12-19T11:00:00Z",
@@ -749,7 +749,7 @@
       {
         "manager": "Ayrton",
         "team": "SpendItLikeBoehly",
-        "points": 70,
+        "points": 71,
         "captain_points": 26,
         "negative": [],
         "bench10": [
@@ -762,7 +762,7 @@
       {
         "manager": "Ciarán",
         "team": "PowerRangersFC",
-        "points": 75,
+        "points": 77,
         "captain_points": 26,
         "negative": [],
         "bench10": [
@@ -775,7 +775,7 @@
       {
         "manager": "Heno",
         "team": "Grovine",
-        "points": 87,
+        "points": 91,
         "captain_points": 13,
         "negative": [],
         "bench10": [],
@@ -786,10 +786,12 @@
       {
         "manager": "Michael",
         "team": "Backstreet Moyes",
-        "points": 97,
+        "points": 96,
         "captain_points": 26,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Alysson"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
