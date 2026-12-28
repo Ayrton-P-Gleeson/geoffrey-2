@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T01:40:19.028100+00:00",
+  "generated_at": "2026-12-28T09:42:06.355027+00:00",
   "league_id": 1465498,
   "season": "Gameweek 17",
-  "latest_finished_gw": 16,
+  "latest_finished_gw": 17,
   "gameweek_deadlines": {
     "1": "2026-08-21T17:30:00Z",
     "2": "2026-08-28T17:30:00Z",
@@ -44,7 +44,7 @@
     "38": "2027-05-30T13:30:00Z"
   },
   "display_gw": 17,
-  "display_status": "live",
+  "display_status": "finished",
   "average": 57,
   "managers": [
     {
@@ -52,24 +52,24 @@
       "manager": "Ayrton",
       "team": "SpendItLikeBoehly",
       "gw_points": 69,
-      "fine_total": 0,
-      "total_fines": 29
+      "fine_total": 1,
+      "total_fines": 30
     },
     {
       "id": 8392502,
       "manager": "Ciarán",
       "team": "PowerRangersFC",
       "gw_points": 65,
-      "fine_total": 0,
-      "total_fines": 52
+      "fine_total": 2,
+      "total_fines": 54
     },
     {
       "id": 68523,
       "manager": "Heno",
       "team": "Grovine",
       "gw_points": 81,
-      "fine_total": 0,
-      "total_fines": 37
+      "fine_total": 1,
+      "total_fines": 38
     },
     {
       "id": 2182665,
@@ -80,7 +80,29 @@
       "total_fines": 21
     }
   ],
-  "fines": [],
+  "fines": [
+    {
+      "key": "gw17-2656684-Bench player ≥10",
+      "gw": 17,
+      "manager": "Ayrton",
+      "reason": "Bench player ≥10",
+      "amount": 1
+    },
+    {
+      "key": "gw17-8392502-Lowest of four",
+      "gw": 17,
+      "manager": "Ciarán",
+      "reason": "Lowest of four",
+      "amount": 2
+    },
+    {
+      "key": "gw17-68523-Bench player ≥10",
+      "gw": 17,
+      "manager": "Heno",
+      "reason": "Bench player ≥10",
+      "amount": 1
+    }
+  ],
   "all_fines": [
     {
       "key": "gw1-2656684-Below official FPL average",
@@ -732,6 +754,27 @@
       "manager": "Michael",
       "reason": "Bench player ≥10",
       "amount": 1
+    },
+    {
+      "key": "gw17-2656684-Bench player ≥10",
+      "gw": 17,
+      "manager": "Ayrton",
+      "reason": "Bench player ≥10",
+      "amount": 1
+    },
+    {
+      "key": "gw17-8392502-Lowest of four",
+      "gw": 17,
+      "manager": "Ciarán",
+      "reason": "Lowest of four",
+      "amount": 2
+    },
+    {
+      "key": "gw17-68523-Bench player ≥10",
+      "gw": 17,
+      "manager": "Heno",
+      "reason": "Bench player ≥10",
+      "amount": 1
     }
   ],
   "fine_totals": [
@@ -739,19 +782,19 @@
       "manager": "Ayrton",
       "team": "SpendItLikeBoehly",
       "id": 2656684,
-      "total_fines": 29
+      "total_fines": 30
     },
     {
       "manager": "Ciarán",
       "team": "PowerRangersFC",
       "id": 8392502,
-      "total_fines": 52
+      "total_fines": 54
     },
     {
       "manager": "Heno",
       "team": "Grovine",
       "id": 68523,
-      "total_fines": 37
+      "total_fines": 38
     },
     {
       "manager": "Michael",
@@ -763,8 +806,8 @@
   "gameweek_detail": {
     "gw": 17,
     "average": 57,
-    "finished": false,
-    "status": "live",
+    "finished": true,
+    "status": "finished",
     "deadline_at": "2026-12-26T11:00:00Z",
     "managers": [
       {
@@ -777,8 +820,10 @@
           "Kinsky"
         ],
         "reds": [],
-        "reasons": [],
-        "fine_total": 0
+        "reasons": [
+          "Bench ≥10 ×1 (€1)"
+        ],
+        "fine_total": 1
       },
       {
         "manager": "Ciarán",
@@ -788,8 +833,10 @@
         "negative": [],
         "bench10": [],
         "reds": [],
-        "reasons": [],
-        "fine_total": 0
+        "reasons": [
+          "Lowest of four (€2)"
+        ],
+        "fine_total": 2
       },
       {
         "manager": "Heno",
@@ -801,8 +848,10 @@
           "Kinsky"
         ],
         "reds": [],
-        "reasons": [],
-        "fine_total": 0
+        "reasons": [
+          "Bench ≥10 ×1 (€1)"
+        ],
+        "fine_total": 1
       },
       {
         "manager": "Michael",
