@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:42:06.355027+00:00",
+  "generated_at": "2026-12-28T20:46:25.260624+00:00",
   "league_id": 1465498,
   "season": "Gameweek 17",
   "latest_finished_gw": 17,
@@ -45,13 +45,13 @@
   },
   "display_gw": 17,
   "display_status": "finished",
-  "average": 57,
+  "average": 60,
   "managers": [
     {
       "id": 2656684,
       "manager": "Ayrton",
       "team": "SpendItLikeBoehly",
-      "gw_points": 69,
+      "gw_points": 70,
       "fine_total": 1,
       "total_fines": 30
     },
@@ -59,7 +59,7 @@
       "id": 8392502,
       "manager": "Ciarán",
       "team": "PowerRangersFC",
-      "gw_points": 65,
+      "gw_points": 68,
       "fine_total": 2,
       "total_fines": 54
     },
@@ -805,7 +805,7 @@
   ],
   "gameweek_detail": {
     "gw": 17,
-    "average": 57,
+    "average": 60,
     "finished": true,
     "status": "finished",
     "deadline_at": "2026-12-26T11:00:00Z",
@@ -813,7 +813,7 @@
       {
         "manager": "Ayrton",
         "team": "SpendItLikeBoehly",
-        "points": 69,
+        "points": 70,
         "captain_points": 24,
         "negative": [],
         "bench10": [
@@ -828,7 +828,7 @@
       {
         "manager": "Ciarán",
         "team": "PowerRangersFC",
-        "points": 65,
+        "points": 68,
         "captain_points": 24,
         "negative": [],
         "bench10": [],
