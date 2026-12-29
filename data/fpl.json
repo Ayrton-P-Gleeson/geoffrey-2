@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T12:22:49.855373+00:00",
+  "generated_at": "2026-12-29T20:26:47.191755+00:00",
   "league_id": 1465498,
-  "season": "Gameweek 17",
+  "season": "Gameweek 18",
   "latest_finished_gw": 17,
   "gameweek_deadlines": {
     "1": "2026-08-21T17:30:00Z",
@@ -43,66 +43,44 @@
     "37": "2027-05-23T12:30:00Z",
     "38": "2027-05-30T13:30:00Z"
   },
-  "display_gw": 17,
-  "display_status": "finished",
-  "average": 60,
+  "display_gw": 18,
+  "display_status": "live",
+  "average": 0,
   "managers": [
     {
       "id": 2656684,
       "manager": "Ayrton",
       "team": "SpendItLikeBoehly",
-      "gw_points": 70,
-      "fine_total": 1,
+      "gw_points": 0,
+      "fine_total": 0,
       "total_fines": 30
     },
     {
       "id": 8392502,
       "manager": "Ciarán",
       "team": "PowerRangersFC",
-      "gw_points": 68,
-      "fine_total": 2,
+      "gw_points": 0,
+      "fine_total": 0,
       "total_fines": 54
     },
     {
       "id": 68523,
       "manager": "Heno",
       "team": "Grovine",
-      "gw_points": 81,
-      "fine_total": 1,
+      "gw_points": 0,
+      "fine_total": 0,
       "total_fines": 38
     },
     {
       "id": 2182665,
       "manager": "Michael",
       "team": "Backstreet Moyes",
-      "gw_points": 96,
+      "gw_points": 0,
       "fine_total": 0,
       "total_fines": 21
     }
   ],
-  "fines": [
-    {
-      "key": "gw17-2656684-Bench player ≥10",
-      "gw": 17,
-      "manager": "Ayrton",
-      "reason": "Bench player ≥10",
-      "amount": 1
-    },
-    {
-      "key": "gw17-8392502-Lowest of four",
-      "gw": 17,
-      "manager": "Ciarán",
-      "reason": "Lowest of four",
-      "amount": 2
-    },
-    {
-      "key": "gw17-68523-Bench player ≥10",
-      "gw": 17,
-      "manager": "Heno",
-      "reason": "Bench player ≥10",
-      "amount": 1
-    }
-  ],
+  "fines": [],
   "all_fines": [
     {
       "key": "gw1-2656684-Below official FPL average",
@@ -804,60 +782,50 @@
     }
   ],
   "gameweek_detail": {
-    "gw": 17,
-    "average": 60,
-    "finished": true,
-    "status": "finished",
-    "deadline_at": "2026-12-26T11:00:00Z",
+    "gw": 18,
+    "average": 0,
+    "finished": false,
+    "status": "live",
+    "deadline_at": "2026-12-29T18:00:00Z",
     "managers": [
       {
         "manager": "Ayrton",
         "team": "SpendItLikeBoehly",
-        "points": 70,
-        "captain_points": 24,
+        "points": 0,
+        "captain_points": 2,
         "negative": [],
-        "bench10": [
-          "Kinsky"
-        ],
+        "bench10": [],
         "reds": [],
-        "reasons": [
-          "Bench ≥10 ×1 (€1)"
-        ],
-        "fine_total": 1
+        "reasons": [],
+        "fine_total": 0
       },
       {
         "manager": "Ciarán",
         "team": "PowerRangersFC",
-        "points": 68,
-        "captain_points": 24,
+        "points": 0,
+        "captain_points": 2,
         "negative": [],
         "bench10": [],
         "reds": [],
-        "reasons": [
-          "Lowest of four (€2)"
-        ],
-        "fine_total": 2
+        "reasons": [],
+        "fine_total": 0
       },
       {
         "manager": "Heno",
         "team": "Grovine",
-        "points": 81,
-        "captain_points": 24,
+        "points": 0,
+        "captain_points": 2,
         "negative": [],
-        "bench10": [
-          "Kinsky"
-        ],
+        "bench10": [],
         "reds": [],
-        "reasons": [
-          "Bench ≥10 ×1 (€1)"
-        ],
-        "fine_total": 1
+        "reasons": [],
+        "fine_total": 0
       },
       {
         "manager": "Michael",
         "team": "Backstreet Moyes",
-        "points": 96,
-        "captain_points": 24,
+        "points": 0,
+        "captain_points": 2,
         "negative": [],
         "bench10": [],
         "reds": [],
