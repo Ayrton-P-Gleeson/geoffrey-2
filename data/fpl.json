@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:57:17.304706+00:00",
+  "generated_at": "2026-12-30T22:44:50.995111+00:00",
   "league_id": 1465498,
   "season": "Gameweek 18",
   "latest_finished_gw": 17,
@@ -794,7 +794,9 @@
         "points": 21,
         "captain_points": 4,
         "negative": [],
-        "bench10": [],
+        "bench10": [
+          "Wirtz"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
@@ -807,7 +809,9 @@
         "negative": [
           "Ajayi"
         ],
-        "bench10": [],
+        "bench10": [
+          "Barnes"
+        ],
         "reds": [],
         "reasons": [],
         "fine_total": 0
